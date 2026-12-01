@@ -1,6 +1,6 @@
 # OEIS A215926 and almost perfect numbers
 
-Lean 4 proof, search program and manuscript for the following result.
+Lean 4 proof and search program for the following result.
 
 For `n ≥ 2` let `a(n)` be the smallest deficient number `k` such that `k·n` is
 not deficient ([OEIS A215926](https://oeis.org/A215926)). The OEIS entry states
@@ -24,7 +24,8 @@ perfect; whether there are others is a classical open problem.
   holds for all `n ≤ N` and Conjecture 2 for all `m` with `2^m ≤ N + 1`.
 
 So neither conjecture is settled here: Conjecture 1 is shown to be exactly as
-hard as a known open problem. The proofs are short and elementary.
+hard as a known open problem. The proofs are short and elementary; a
+human-readable version is in the [paper](../paper/paper.pdf).
 
 ## Files
 
@@ -32,7 +33,6 @@ hard as a known open problem. The proofs are short and elementary.
 | --- | --- |
 | `A215926.lean` | Lean 4 formalization of all the results above (about 800 lines) |
 | `almost_perfect_search.c` | Search for almost perfect numbers up to `10^16` |
-| `paper/a215926.tex`, `paper/a215926.pdf` | Manuscript by Hao Li, with human-readable proofs |
 
 ## Checking the proof
 
